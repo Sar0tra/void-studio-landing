@@ -30,7 +30,7 @@ export default function Navbar() {
           borderBottom: '1px solid rgba(255,255,255,0.06)',
         } : {}),
       }}>
-        <a href="#" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <a href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
           <span style={{
             width: '28px', height: '28px', borderRadius: '6px',
             background: '#d4ff00',

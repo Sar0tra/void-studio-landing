@@ -73,7 +73,7 @@ export default function ContactSection() {
           <span style={{ fontSize: '0.85rem', color: '#333' }}>© 2026 VOID Studio. Všechna práva vyhrazena.</span>
           <div style={{ display: 'flex', gap: '2rem' }}>
             {['Twitter', 'LinkedIn', 'Dribbble', 'GitHub'].map(s => (
-              <a key={s} href="#" data-hover style={{
+              <a key={s} href={`https://${s.toLowerCase()}.com`} target="_blank" rel="noreferrer" data-hover style={{
                 fontSize: '0.8rem', color: '#444', textDecoration: 'none',
                 transition: 'color 0.2s', letterSpacing: '0.02em',
               }}
